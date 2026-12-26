@@ -1,4 +1,6 @@
 > **Code review sandbox.** This repository holds snapshots of [Payload](https://github.com/payloadcms/payload), the open-source headless CMS by Payload CMS, LLC, used under its MIT licence (see LICENSE.md). It is not affiliated with or endorsed by the Payload project. Please report issues and send contributions upstream, not here.
+>
+> Results and answer key of the code review test: [RESULTS.md](RESULTS.md). Mistakes in the test: https://github.com/rajeshdavidbabu/ledgerlite-demo/issues
 
 <a href="https://payloadcms.com"><img width="100%" src="https://l4wlsi8vxy8hre4v.public.blob.vercel-storage.com/github-banner-new-logo.jpg" alt="Payload headless CMS Admin panel built with React" /></a>
 <br />
